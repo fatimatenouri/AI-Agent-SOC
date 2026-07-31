@@ -1,0 +1,32 @@
+# Secrets
+.env
+
+# Fichier de contexte de travail local (ne pas exposer publiquement)
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Données locales générées (historique des incidents)
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# Artefacts de test (captures/logs Playwright)
+.playwright-mcp/
+MCP playwright screenshots/
+
+# OS
+Thumbs.db
+.DS_Store
